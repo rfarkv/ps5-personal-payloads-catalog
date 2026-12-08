@@ -12,7 +12,7 @@ You choose which GitHub repositories to track, and a GitHub Action keeps `payloa
 2. In your fork, open the **Actions** tab and click the button to enable workflows.
 3. Go to **Settings → Actions → General**, and under **Workflow permissions** select **Read and write permissions**. Save. Then go back to **Actions**, open **Update payloads.json** and click **Run workflow** once.
 4. Go to **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`. Save and wait about a minute.
-5. Create a [GitHub token](#github-token) with access to only your fork.
+5. Create a [GitHub token](#github-token) with access to only your fork, and set both **Contents** and **Actions** to *Read and write*.
 6. Open `https://YOUR-USER.github.io/ps5-personal-payloads-catalog/manage/`, click **Set GitHub token**, paste it and click **Save**. Leave **Code source** on **Upstream** ([what's the difference?](#code-source-upstream-or-local)).
 7. Remove the example payloads you don't want, then click **+ Add** to [add yours](#adding-payloads).
 8. [Add your payload repository URL to the PS5 Payload Manager](#using-it-in-the-ps5-payload-manager).
