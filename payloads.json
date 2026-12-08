@@ -104,6 +104,32 @@
       "last_update": "2026-08-04",
       "checksum": "c37019c351c1c5b05b43adbac29d85bfd25f8c0ab9d94371cacab1945d8e0fd0",
       "details_url": "https://raw.githubusercontent.com/drakmor/fan_target/main/README.md"
+    },
+    {
+      "id": "ps5-payload-dev-klogsrv-klogsrv-ps5",
+      "name": "klogsrv-ps5",
+      "description": "A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232",
+      "filename": "klogsrv-ps5.elf",
+      "version": "0.9",
+      "url": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps5.elf",
+      "author": "ps5-payload-dev",
+      "source": "https://github.com/ps5-payload-dev/klogsrv",
+      "last_update": "2026-08-02",
+      "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
+      "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/klogsrv/master/README.md"
+    },
+    {
+      "id": "griches-ps5_devtools",
+      "name": "PS5_DevTools",
+      "description": "Crash reports and memory graphs for homebrew on a jailbroken PS5: a resident payload that records every crash with backtraces and graphs each title's memory, with a dashboard on your network.",
+      "filename": "ps5devtools.elf",
+      "version": "0.1.0",
+      "url": "https://github.com/griches/PS5_DevTools/releases/download/v0.1.0/ps5devtools.elf",
+      "author": "griches",
+      "source": "https://github.com/griches/PS5_DevTools",
+      "last_update": "2026-10-14",
+      "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
+      "details_url": "https://raw.githubusercontent.com/griches/PS5_DevTools/main/README.md"
     }
   ]
 }
