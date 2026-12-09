@@ -117,6 +117,19 @@
       "last_update": "2026-10-14",
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
       "details_url": "https://raw.githubusercontent.com/griches/PS5_DevTools/main/README.md"
+    },
+    {
+      "id": "holdmysocks-ps5-tailscale",
+      "name": "ps5-tailscale",
+      "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
+      "filename": "tailscale-0.7.6.elf",
+      "version": "0.7.6",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
+      "author": "holdmysocks",
+      "source": "https://github.com/holdmysocks/ps5-tailscale",
+      "last_update": "2026-12-02",
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "details_url": "https://raw.githubusercontent.com/holdmysocks/ps5-tailscale/main/README.md"
     }
   ]
 }
