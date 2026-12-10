@@ -130,6 +130,19 @@
       "last_update": "2026-12-02",
       "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
       "details_url": "https://raw.githubusercontent.com/holdmysocks/ps5-tailscale/main/README.md"
+    },
+    {
+      "id": "itsjokerzz-nexhen-nexhen-ps5",
+      "name": "nexHEN-PS5",
+      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+      "filename": "nexHEN-PS5.elf",
+      "version": "1.05",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN",
+      "last_update": "2026-12-09",
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
+      "details_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/README.md"
     }
   ]
 }
