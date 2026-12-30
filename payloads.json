@@ -195,6 +195,19 @@
       "last_update": "2026-12-19",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
+    },
+    {
+      "id": "lowbit-leonida-enhanced-edition",
+      "name": "leonida-enhanced-edition",
+      "description": "GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features.",
+      "filename": "leonida-ee.elf",
+      "version": "3.4.0",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
+      "author": "lowbit",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition",
+      "last_update": "2026-12-30",
+      "checksum": "5994fbde04a2a5e1a50f6e4f4d50e375d262ebe34827c6572c6fc8f7f4e029d1",
+      "details_url": "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/main/README.md"
     }
   ]
 }
