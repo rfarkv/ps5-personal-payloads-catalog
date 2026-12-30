@@ -156,6 +156,19 @@
       "last_update": "2026-11-25",
       "checksum": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf",
       "details_url": "https://raw.githubusercontent.com/porhe911/App-Title/main/README.md"
+    },
+    {
+      "id": "hsgod-vicetuner",
+      "name": "ViceTuner",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "version": "2.4.4",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "author": "HSgod",
+      "source": "https://github.com/HSgod/ViceTuner",
+      "last_update": "2026-12-26",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "details_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/README.md"
     }
   ]
 }
